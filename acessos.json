@@ -1,0 +1,34 @@
+{
+ "versao": 1,
+ "atualizado_em": "2026-12-01T12:23:10",
+ "acessos": [
+  {
+   "id": "bebe8cf51c38707d9613d1e96c6ccc39e1f7026f5f4b6488884a948ce7ddf34c",
+   "nome": "Eduardo",
+   "ativo": true,
+   "ate": "",
+   "reset": 0
+  },
+  {
+   "id": "966a7e8d5d48bc40dd0578fb179df5efa6960e596457532feecf4fe87c960102",
+   "nome": "Nailson",
+   "ativo": true,
+   "ate": "",
+   "reset": 0
+  },
+  {
+   "id": "1212d8edf9afa19dc8ae865614496ec5a8d7138b50fced7a59a8d09103867629",
+   "nome": "Yago",
+   "ativo": true,
+   "ate": "2026-12-31",
+   "reset": 0
+  },
+  {
+   "id": "f2040bed7b690138b81988a30c7530e3c0579e989e3223d8ccbe423cfda17de5",
+   "nome": "Fafá",
+   "ativo": true,
+   "ate": "2026-12-11",
+   "reset": 0
+  }
+ ]
+}
